@@ -1,97 +1,124 @@
-# For most projects, this workflow file will not need changing; you simply need
-# to commit it to your repository.
-#
-# You may wish to alter this file to override the set of languages analyzed,
-# or to provide custom queries or build logic.
-#
-# ******** NOTE ********
-# We have attempted to detect the languages in your repository. Please check
-# the `language` matrix defined below to confirm you have the correct set of
-# supported CodeQL languages.
-#
-name: "CodeQL Advanced"
 
-on:
-  push:
-    branches: [ "main" ]
-  pull_request:
-    branches: [ "main" ]
-  schedule:
-    - cron: '35 9 * * 1'
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="تعمیر موتور سیار فرزین در تهران، تعمیر تخصصی موتورسیکلت در محل">
+<meta name="theme-color" content="#101512">
+<title>تعمیر موتور سیار فرزین | تهران</title>
 
-jobs:
-  analyze:
-    name: Analyze (${{ matrix.language }})
-    # Runner size impacts CodeQL analysis time. To learn more, please see:
-    #   - https://gh.io/recommended-hardware-resources-for-running-codeql
-    #   - https://gh.io/supported-runners-and-hardware-resources
-    #   - https://gh.io/using-larger-runners (GitHub.com only)
-    # Consider using larger runners or machines with greater resources for possible analysis time improvements.
-    runs-on: ${{ (matrix.language == 'swift' && 'macos-latest') || 'ubuntu-latest' }}
-    permissions:
-      # required for all workflows
-      security-events: write
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;
+background:#101512;
+color:#fff;
+font-family:tahoma,Arial,sans-serif;
+line-height:2;
+}
+header{
+background:#080c09;
+text-align:center;
+padding:35px 15px;
+border-bottom:3px solid #20c56a;
+}
+h1{color:#20d477;font-size:27px}
+h2{color:#20d477}
+section{
+max-width:850px;
+margin:22px auto;
+padding:24px;
+background:#19231c;
+border-radius:15px;
+}
+.hero{text-align:center}
+.hero p{font-size:17px}
+.btn{
+display:inline-block;
+margin:7px;
+padding:12px 20px;
+border-radius:9px;
+text-decoration:none;
+color:white;
+font-weight:bold;
+}
+.call{background:#159c54}
+.whatsapp{background:#168b45}
+.instagram{background:#bd3988}
+.services{padding-right:22px}
+.services li{margin:8px 0}
+.phone{
+direction:ltr;
+display:inline-block;
+color:#20d477;
+font-size:22px;
+}
+footer{text-align:center;padding:25px;color:#aaa}
+@media(max-width:600px){
+section{margin:15px;padding:18px}
+h1{font-size:23px}
+.btn{display:block}
+}
+</style>
+</head>
 
-      # required to fetch internal or private CodeQL packs
-      packages: read
+<body>
 
-      # only required for workflows in private repositories
-      actions: read
-      contents: read
+<header>
+<h1>🔧 تعمیر موتور سیار فرزین</h1>
+<p>تعمیر تخصصی موتورسیکلت در محل شما</p>
+<p>سریع، مطمئن و حرفه‌ای</p>
+</header>
 
-    strategy:
-      fail-fast: false
-      matrix:
-        include:
-        # CodeQL supports the following values keywords for 'language': 'actions', 'c-cpp', 'csharp', 'go', 'java-kotlin', 'javascript-typescript', 'python', 'ruby', 'rust', 'swift'
-        # Use `c-cpp` to analyze code written in C, C++ or both
-        # Use 'java-kotlin' to analyze code written in Java, Kotlin or both
-        # Use 'javascript-typescript' to analyze code written in JavaScript, TypeScript or both
-        # To learn more about changing the languages that are analyzed or customizing the build mode for your analysis,
-        # see https://docs.github.com/en/code-security/code-scanning/creating-an-advanced-setup-for-code-scanning/customizing-your-advanced-setup-for-code-scanning.
-        # If you are analyzing a compiled language, you can modify the 'build-mode' for that language to customize how
-        # your codebase is analyzed, see https://docs.github.com/en/code-security/code-scanning/creating-an-advanced-setup-for-code-scanning/codeql-code-scanning-for-compiled-languages
-    steps:
-    - name: Checkout repository
-      uses: actions/checkout@v7
+<section class="hero">
+<h2>تعمیر موتور در محل شما</h2>
+<p>بدون نیاز به حمل موتور به تعمیرگاه</p>
+<p>عیب‌یابی و تعمیر انواع موتورسیکلت</p>
 
-    # Add any setup steps before running the `github/codeql-action/init` action.
-    # This includes steps like installing compilers or runtimes (`actions/setup-node`
-    # or others). This is typically only required for manual builds.
-    # - name: Setup runtime (example)
-    #   uses: actions/setup-example@v1
+<a class="btn call" href="tel:09300380466">📞 تماس مستقیم</a>
+<a class="btn whatsapp" href="https://wa.me/989300380466" target="_blank" rel="noopener">💬 واتساپ</a>
+<a class="btn instagram" href="https://www.instagram.com/farzin_motour/" target="_blank" rel="noopener">📸 اینستاگرام</a>
+</section>
 
-    # Initializes the CodeQL tools for scanning.
-    - name: Initialize CodeQL
-      uses: github/codeql-action/init@v4
-      with:
-        languages: ${{ matrix.language }}
-        build-mode: ${{ matrix.build-mode }}
-        # If you wish to specify custom queries, you can do so here or in a config file.
-        # By default, queries listed here will override any specified in a config file.
-        # Prefix the list here with "+" to use these queries and those in the config file.
+<section>
+<h2>خدمات تعمیرات</h2>
+<ul class="services">
+<li>تعمیر موتور و عیب‌یابی تخصصی</li>
+<li>تعمیر سیستم برق و سیم‌کشی</li>
+<li>تعمیر استارت و سیستم شارژ</li>
+<li>سرویس و تنظیم موتور</li>
+<li>تعویض قطعات مصرفی</li>
+<li>تعمیر موتورسیکلت در محل</li>
+<li>تعمیر و سرویس انواع موتورسیکلت</li>
+</ul>
+</section>
 
-        # For more details on CodeQL's query packs, refer to: https://docs.github.com/en/code-security/code-scanning/automatically-scanning-your-code-for-vulnerabilities-and-errors/configuring-code-scanning#using-queries-in-ql-packs
-        # queries: security-extended,security-and-quality
+<section>
+<h2>محدوده خدمات در تهران</h2>
+<p>
+تجریش، نیاوران، ولنجک، قیطریه،
+زعفرانیه، دربند، شریعتی و شمال تهران.
+</p>
+</section>
 
-    # If the analyze step fails for one of the languages you are analyzing with
-    # "We were unable to automatically build your code", modify the matrix above
-    # to set the build mode to "manual" for that language. Then modify this step
-    # to build your code.
-    # ℹ️ Command-line programs to run using the OS shell.
-    # 📚 See https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions#jobsjob_idstepsrun
-    - name: Run manual build steps
-      if: matrix.build-mode == 'manual'
-      shell: bash
-      run: |
-        echo 'If you are using a "manual" build mode for one or more of the' \
-          'languages you are analyzing, replace this with the commands to build' \
-          'your code, for example:'
-        echo '  make bootstrap'
-        echo '  make release'
-        exit 1
+<section class="hero">
+<h2>درخواست تعمیرکار</h2>
+<p>فرزین | تعمیر موتور سیار</p>
+<p class="phone">09300380466</p>
+<a class="btn call" href="tel:09300380466">تماس با تعمیرکار</a>
+<a class="btn whatsapp" href="https://wa.me/989300380466" target="_blank" rel="noopener">ارسال درخواست در واتساپ</a>
+</section>
 
-    - name: Perform CodeQL Analysis
-      uses: github/codeql-action/analyze@v4
-      with:
-        category: "/language:${{matrix.language}}"
+<section class="hero">
+<h2>ما را در اینستاگرام دنبال کنید</h2>
+<p>@farzin_motour</p>
+<a class="btn instagram" href="https://www.instagram.com/farzin_motour/" target="_blank" rel="noopener">ورود به پیج اینستاگرام</a>
+</section>
+
+<footer>
+تعمیر موتور سیار فرزین © 2026
+</footer>
+
+</body>
+</html>
